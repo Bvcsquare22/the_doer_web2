@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-12-18",
+  "platform": {
+    "total_steps": 665761798,
+    "total_users": 7378,
+    "rewards_paid_count": 760,
+    "rewards_paid_naira": 201920
+  },
+  "rea": {
+    "joined": "August 2026",
+    "staff_on_doer": 118,
+    "active_last_7_days_percent": 69,
+    "steps_since_joining": 48510930,
+    "streak_days_no_gaps": 117,
+    "latest_champion": { "team": "Projects", "steps": 671262, "prize_naira": 0 }
+  }
+}

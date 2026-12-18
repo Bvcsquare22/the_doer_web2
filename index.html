@@ -708,6 +708,235 @@
       background: var(--gold);
     }
 
+    /* PROBLEM, TRUSTED BY REA, HOW TO APPLY */
+    .pr, .tr, .ap { position: relative; padding: 120px 48px; }
+    .pr, .ap { background: var(--dark-2); }
+    .tr { background: var(--dark); }
+    .pr-inner, .tr-inner, .ap-inner { max-width: 1200px; margin: 0 auto; }
+
+    .st-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(44px, 6vw, 84px);
+      line-height: 0.95;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+    .st-title span { color: var(--gold); }
+    .st-lead {
+      font-size: 19px;
+      line-height: 1.7;
+      color: var(--white-dim);
+      max-width: 640px;
+    }
+
+    .pr-header { max-width: 900px; margin-bottom: 64px; }
+    .pr-facts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2px;
+      margin-bottom: 20px;
+    }
+    .pr-fact {
+      padding: 40px 40px 36px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .pr-fact-big {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(44px, 5vw, 68px);
+      line-height: 1;
+      letter-spacing: 1px;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .pr-fact p { font-size: 17px; line-height: 1.7; color: var(--white-dim); }
+    .pr-sources {
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--white-dimmer);
+      margin-bottom: 72px;
+    }
+    .pr-sources a { color: var(--white-dim); text-decoration: underline; text-underline-offset: 3px; }
+    .pr-sources a:hover { color: var(--gold); }
+
+    .pr-problems {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .pr-card {
+      padding: 48px 40px;
+      background: #161616;
+      border-top: 2px solid var(--gold);
+      min-width: 0;
+    }
+    .pr-tag {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(212, 168, 67, 0.3);
+      padding: 4px 10px;
+      margin-bottom: 24px;
+      font-weight: 700;
+    }
+    .pr-card h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(24px, 2.6vw, 30px);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+    .pr-card p { font-size: 16px; line-height: 1.75; color: var(--white-dim); }
+    .pr-fix {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(212, 168, 67, 0.2);
+    }
+    .pr-fix-label {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .pr-fix p { color: var(--white); }
+
+    .tr-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 64px;
+      align-items: center;
+      margin-bottom: 64px;
+    }
+    .tr-logo-wrap { animation: floatUp 4s ease-in-out infinite; }
+    .tr-logo-card {
+      background: #F0EBE1;
+      padding: 28px 32px;
+      border-radius: 18px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(212, 168, 67, 0.25), 0 0 80px rgba(212, 168, 67, 0.1);
+      width: 340px;
+      max-width: 100%;
+    }
+    .tr-logo-card img { display: block; width: 100%; height: auto; }
+
+    .tr-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 2px;
+    }
+    .tr-stat {
+      padding: 36px 28px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      min-width: 0;
+    }
+    .tr-stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(28px, 3.2vw, 54px);
+      line-height: 1;
+      letter-spacing: 1px;
+      color: var(--gold);
+      margin-bottom: 10px;
+      white-space: nowrap;
+    }
+    .tr-stat-label { font-size: 14px; line-height: 1.5; color: var(--white-dim); }
+
+    .tr-platform {
+      margin-top: 56px;
+      padding-top: 40px;
+      border-top: 1px solid rgba(212, 168, 67, 0.18);
+    }
+    .tr-platform-label {
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 28px;
+    }
+    .tr-platform-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .tr-platform-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(30px, 4vw, 52px);
+      line-height: 1;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      white-space: nowrap;
+    }
+    .tr-platform-text { font-size: 14px; color: var(--white-dim); }
+
+    .ap-header { max-width: 760px; margin-bottom: 64px; }
+    .ap-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .ap-card {
+      padding: 48px 40px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .ap-card h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(36px, 4vw, 48px);
+      letter-spacing: 2px;
+      line-height: 1;
+      margin-bottom: 32px;
+    }
+    .ap-steps { list-style: none; margin: 0 0 36px; padding: 0; flex: 1; }
+    .ap-steps li { display: flex; gap: 18px; margin-bottom: 24px; }
+    .ap-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 30px;
+      line-height: 1;
+      color: var(--gold);
+      flex: 0 0 34px;
+    }
+    .ap-steps strong { display: block; font-family: 'Syne', sans-serif; font-size: 18px; margin-bottom: 4px; }
+    .ap-steps div span { font-size: 15px; line-height: 1.6; color: var(--white-dim); display: block; }
+    .ap-btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 18px 24px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--dark);
+      transition: background 0.3s, transform 0.3s;
+    }
+    .ap-btn:hover { background: #e8be5a; transform: translateY(-2px); }
+    .ap-btn-outline { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+    .ap-btn-outline:hover { background: var(--gold); color: var(--dark); }
+    .ap-note { margin-top: 14px; font-size: 13px; color: var(--white-dimmer); text-align: center; }
+
+    @media (max-width: 900px) {
+      .pr, .tr, .ap { padding: 90px 20px; }
+      .pr-facts, .pr-problems, .ap-grid { grid-template-columns: minmax(0, 1fr); }
+      .pr-fact { padding: 32px 24px; }
+      .pr-card, .ap-card { padding: 36px 24px; }
+      .tr-top { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+      .tr-logo-card { width: 280px; }
+      .tr-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tr-stat { padding: 28px 20px; }
+      .tr-platform-row { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    }
+    @media (max-width: 480px) {
+      .tr-stats { grid-template-columns: minmax(0, 1fr); }
+    }
+
     /* APP TOUR */
     .app-tour {
       padding: 120px 48px 140px;
@@ -2386,6 +2615,109 @@
     </div>
   </section>
 
+  <section class="pr" id="problem">
+    <div class="pr-inner">
+      <div class="pr-header">
+        <div class="section-label reveal">The Problem</div>
+        <h2 class="st-title reveal">Desk Jobs Are Quietly <span>Killing</span> Nigerian Workers.</h2>
+        <p class="st-lead reveal">Long hours in a chair, more hours in traffic, and no reason to move. The research is plain about what that costs.</p>
+      </div>
+      <div class="pr-facts">
+        <div class="pr-fact reveal delay-1">
+          <div class="pr-fact-big">About Half</div>
+          <p>of Nigerian adults are physically inactive, and the figure is higher in cities than in rural areas.</p>
+        </div>
+        <div class="pr-fact reveal delay-2">
+          <div class="pr-fact-big">Higher Risk</div>
+          <p>More time sitting raises the risk of heart disease, diabetes, cancer and early death.</p>
+        </div>
+      </div>
+      <p class="pr-sources reveal">Sources: <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9424057/" target="_blank" rel="noopener">Epidemiology of physical inactivity in Nigeria, systematic review and meta-analysis (2021)</a>. <a href="https://link.springer.com/10.1186/s12966-020-01044-0" target="_blank" rel="noopener">Evidence review behind the WHO 2020 guidelines on sedentary behaviour</a>.</p>
+
+      <div class="pr-problems">
+        <div class="pr-card reveal delay-1">
+          <div class="pr-tag">Problem 1: Workers and organizations</div>
+          <h3>Your staff sit all day. You pay for it.</h3>
+          <p>Tired, unwell staff cost every organization in sick days, low energy and lost output. Wellness programs fail because nothing is at stake.</p>
+          <div class="pr-fix">
+            <div class="pr-fix-label">The Doer fix</div>
+            <p>Turn your workforce into a walking challenge. Departments compete, steps are tracked automatically, and winners earn real rewards.</p>
+          </div>
+        </div>
+        <div class="pr-card reveal delay-2">
+          <div class="pr-tag">Problem 2: Brands</div>
+          <h3>Brands pay for attention and get ignored.</h3>
+          <p>Ads get scrolled past. Impressions are bought by the thousand and remembered by almost no one. A brand cannot prove anyone did anything because of what it paid for.</p>
+          <div class="pr-fix">
+            <div class="pr-fix-label">The Doer fix</div>
+            <p>Sponsor a challenge and pay for real movement. People walk toward your reward for days, and your dashboard shows who finished and who redeemed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tr" id="trusted">
+    <div class="tr-inner">
+      <div class="tr-top">
+        <div>
+          <div class="section-label reveal">Already Running</div>
+          <h2 class="st-title reveal">Trusted By The Rural <span>Electrification</span> Agency.</h2>
+          <p class="st-lead reveal">On Doer since August. Real figures from Doer's live system, as of <span data-stat="as_of" data-format="date">18 December 2026</span>.</p>
+        </div>
+        <div class="tr-logo-wrap">
+          <div class="tr-logo-card"><img src="images/rea-logo.png" alt="Rural Electrification Agency (REA) logo" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="tr-stats">
+        <div class="tr-stat reveal delay-1"><div class="tr-stat-num" data-stat="rea.staff_on_doer" data-format="int">118</div><div class="tr-stat-label">Staff on Doer</div></div>
+        <div class="tr-stat reveal delay-2"><div class="tr-stat-num" data-stat="rea.active_last_7_days_percent" data-format="percent">69%</div><div class="tr-stat-label">Walked in the last 7 days</div></div>
+        <div class="tr-stat reveal delay-3"><div class="tr-stat-num" data-stat="rea.steps_since_joining" data-format="int">48,510,930</div><div class="tr-stat-label">Steps since August</div></div>
+        <div class="tr-stat reveal delay-4"><div class="tr-stat-num" data-stat="rea.streak_days_no_gaps" data-format="int">117</div><div class="tr-stat-label">Days in a row, no gaps</div></div>
+      </div>
+      <div class="tr-platform">
+        <div class="tr-platform-label reveal">Across all of Doer</div>
+        <div class="tr-platform-row">
+          <div class="reveal delay-1"><div class="tr-platform-num" data-stat="platform.total_users" data-format="int">7,378</div><div class="tr-platform-text">People on Doer</div></div>
+          <div class="reveal delay-2"><div class="tr-platform-num" data-stat="platform.total_steps" data-format="million">665.8 million</div><div class="tr-platform-text">Steps walked</div></div>
+          <div class="reveal delay-3"><div class="tr-platform-num" data-stat="platform.rewards_paid_count" data-format="int">760</div><div class="tr-platform-text">Rewards paid</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ap" id="apply">
+    <div class="ap-inner">
+      <div class="ap-header">
+        <div class="section-label reveal">How To Apply</div>
+        <h2 class="st-title reveal">Two Ways Into <span>Doer.</span></h2>
+        <p class="st-lead reveal">Whether you run a workforce or a brand, you can be live in days.</p>
+      </div>
+      <div class="ap-grid">
+        <div class="ap-card reveal delay-1">
+          <h3>For Organizations</h3>
+          <ol class="ap-steps">
+            <li><span class="ap-num">1</span><div><strong>Tell us about your organization</strong><span>A two minute form.</span></div></li>
+            <li><span class="ap-num">2</span><div><strong>We set up your space</strong><span>Your departments, ready for your admins.</span></div></li>
+            <li><span class="ap-num">3</span><div><strong>Launch your first challenge</strong><span>Any admin picks the format, the departments and the reward.</span></div></li>
+          </ol>
+          <a class="ap-btn" href="organizations.html#contact">Apply as an organization</a>
+          <p class="ap-note">We reply within 48 hours.</p>
+        </div>
+        <div class="ap-card reveal delay-2">
+          <h3>For Brands</h3>
+          <ol class="ap-steps">
+            <li><span class="ap-num">1</span><div><strong>Tell us your goal</strong><span>What you want people to do, and who you want to reach.</span></div></li>
+            <li><span class="ap-num">2</span><div><strong>We build the challenge with you</strong><span>Your name, your reward, your timeline.</span></div></li>
+            <li><span class="ap-num">3</span><div><strong>Go live and watch your dashboard</strong><span>See who finished and who redeemed.</span></div></li>
+          </ol>
+          <a class="ap-btn ap-btn-outline" href="brands.html#contact">Apply as a brand</a>
+          <p class="ap-note">We reply within 48 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="app-tour" id="app-tour">
     <div class="app-tour-inner">
       <div class="app-tour-header reveal">
@@ -3017,6 +3349,27 @@
     // REVEAL
     const obs = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }), { threshold: 0.15 });
     document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => obs.observe(el));
+
+    // LIVE STATS: values come from /stats.json so they can be updated without touching the page
+    (function () {
+      var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+      var fmt = {
+        int: function (n) { return Math.round(n).toLocaleString('en-NG'); },
+        percent: function (n) { return Math.round(n) + '%'; },
+        million: function (n) { return (n / 1e6).toFixed(1) + ' million'; },
+        date: function (s) { var d = String(s).split('-'); return parseInt(d[2], 10) + ' ' + months[parseInt(d[1], 10) - 1] + ' ' + d[0]; }
+      };
+      fetch('stats.json', { cache: 'no-cache' })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          document.querySelectorAll('[data-stat]').forEach(function (el) {
+            var v = el.getAttribute('data-stat').split('.').reduce(function (o, k) { return o && o[k]; }, data);
+            var f = fmt[el.getAttribute('data-format') || 'int'];
+            if (v !== undefined && v !== null && f) el.textContent = f(v);
+          });
+        })
+        .catch(function () {});
+    })();
 
     // FAQ
     function toggleFaq(btn) {
