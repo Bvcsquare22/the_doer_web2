@@ -73,7 +73,7 @@ section { position: relative; }
   overflow-wrap: break-word;
 }
 .h-card {
-  font-size: clamp(21px, 2.2vw, 26px); font-weight: 800; line-height: 1.25;
+  font-family: var(--display); font-size: clamp(21px, 2.2vw, 26px); font-weight: 800; line-height: 1.25;
   margin-bottom: 14px; letter-spacing: -0.2px;
 }
 .gold { color: var(--gold); }
@@ -258,7 +258,7 @@ section { position: relative; }
 .sp .phone-shot { max-width: 250px; margin: 0 auto 32px; transition: transform .4s; }
 .sp .phone-shot:hover { transform: translateY(-8px); }
 .sp-num { font-size: 14px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
-.sp h3 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+.sp h3 { font-family: var(--display); font-size: 22px; font-weight: 800; margin-bottom: 8px; }
 .sp p { color: var(--text-2); }
 .sp:nth-child(2) { margin-top: 48px; }
 
@@ -271,7 +271,7 @@ section { position: relative; }
   width: 46px; height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
   background: rgba(212,168,67,.1); border: 1px solid var(--line-gold); font-size: 21px; margin-bottom: 20px;
 }
-.feature h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
+.feature h3 { font-family: var(--display); font-size: 18px; font-weight: 800; margin-bottom: 8px; }
 .feature p { font-size: 16px; color: var(--text-2); }
 
 /* AUDIENCE CARDS (two ways in) */
@@ -364,7 +364,7 @@ section { position: relative; }
 .faq .q-tag { display: block; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; font-weight: 800; }
 
 /* FINAL CTA */
-.final { padding: 140px 0; text-align: center; overflow: hidden; }
+.final { padding: 140px 0; text-align: center; overflow: hidden; border-top: 1px solid var(--line); }
 .final::before { content: ''; position: absolute; inset: 0; background: radial-gradient(600px 400px at 50% 50%, rgba(212,168,67,.1), transparent 70%); pointer-events: none; }
 .final-img { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); width: min(900px, 92%); opacity: .32; -webkit-mask-image: linear-gradient(to top, #000 10%, transparent 85%); mask-image: linear-gradient(to top, #000 10%, transparent 85%); pointer-events: none; }
 .final .wrap { position: relative; }
